@@ -1020,6 +1020,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0208-implement-trie-prefix-tree) |
 | [0232-implement-queue-using-stacks](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0232-implement-queue-using-stacks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0901-online-stock-span](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Trie
@@ -1144,6 +1145,7 @@
 | [0735-asteroid-collision](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -1163,6 +1165,7 @@
 | [0496-next-greater-element-i](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0901-online-stock-span) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Counting Sort
@@ -1329,6 +1332,7 @@
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0901-online-stock-span](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/princekamriya321-sys/Leetcode-Problems/tree/master/1352-product-of-the-last-k-numbers) |
 ## Geometry
 |  |
